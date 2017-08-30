@@ -17,5 +17,5 @@ input = an array of items required to make the recipe. You can have up to 81 ite
 
 ## Removing recipes:
     mods.extendedcrafting.TableCrafting.remove(<output>);
-output = the item of which you want all of their recipes removed
+output = the item of which you want their recipes removed
 
