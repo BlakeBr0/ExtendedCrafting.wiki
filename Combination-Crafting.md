@@ -1,6 +1,6 @@
 # CraftTweaker Syntax
 ## Adding a new recipe:
-    mods.extendedcrafting.CombinationCrafting.addRecipe(output, rfCost, rfRate, input, [pedestalItem, pedestalItem]);
+    mods.extendedcrafting.CombinationCrafting.addRecipe(<output>, rfCost, rfRate, <input>, [<pedestalItem>, <pedestalItem>]);
 output = the item the recipe is for  
 rfCost = the amount of RF required to craft this recipe  
 rfRate = (OPTIONAL) the rate the recipe should take RF. rfCost/rfRate = the number of ticks required to craft the recipe. If this isn't defined it will use the default value defined in the configuration file  
