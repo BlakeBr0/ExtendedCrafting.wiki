@@ -12,6 +12,6 @@ output = the item the recipe creates
 ## Shapeless:  
     mods.extendedcrafting.TableCrafting.addShapeless(tier, <output>, [<input>, <input>]);  
 tier = (OPTIONAL) the required crafting table tier. The tiers are 1-4, or 0 for any that are big enough. Not adding this parameter will make the tier 0  
-output = the item the recipe creates
-input = an array of items required to make the recipe. You can have up to 81 items
+output = the item the recipe creates  
+input = an array of items required to make the recipe. You can have up to 81 items  
 
