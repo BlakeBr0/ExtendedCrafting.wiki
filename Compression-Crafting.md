@@ -1,6 +1,7 @@
 # CraftTweaker Syntax
 ## Adding a recipe:
     mods.extendedcrafting.CompressionCrafting.addRecipe(<output>, <input>, inputCount, <catalyst>, rfCost);
+    
     mods.extendedcrafting.CompressionCrafting.addRecipe(<output>, <input>, inputCount, <catalyst>, rfCost, rfRate);
 output = the item this recipe creates  
 input = the item that is required to make the output  
