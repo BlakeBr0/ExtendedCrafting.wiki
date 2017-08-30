@@ -9,6 +9,6 @@ pedestalItems = an array of items that are required to be on pedestals for the r
 ### Example:
     mods.extendedcrafting.CombinationCrafting.addRecipe(<minecraft:stick> * 10, 10000, 100, <minecraft:diamond>, [<ore:ingotIron>, <minecraft:stick>]);
 
-## Removing a recipe:
+## Removing recipes:
     mods.extendedcrafting.CombinationCrafting.remove(<output>);
 output = the item of which you want their recipes removed
