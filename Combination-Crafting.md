@@ -8,3 +8,7 @@ input = the input item that will go in the middle on the crafting core
 pedestalItems = an array of items that are required to be on pedestals for the recipe. You can have anywhere from 0-48 of them   
 ### Example:
     mods.extendedcrafting.CombinationCrafting.addRecipe(<minecraft:stick> * 10, 10000, 100, <minecraft:diamond>, [<ore:ingotIron>, <minecraft:stick>]);
+
+## Removing a recipe:
+    mods.extendedcrafting.CombinationCrafting.remove(<output>);
+output = the item of which you want their recipes removed
