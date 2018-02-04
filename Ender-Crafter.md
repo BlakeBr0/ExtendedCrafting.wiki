@@ -2,7 +2,7 @@ CraftTweaker Syntax
 
 Adding a new shaped recipe:
 
-     mods.extendedcrafting.TableCrafting.addShaped(<output>, [[<>, <>, <>], [<>, <>, <>], [<>, <>, <>]]);  
+     mods.extendedcrafting.EnderCrafting.addShaped(<output>, [[<>, <>, <>], [<>, <>, <>], [<>, <>, <>]]);  
 
 
 output = the item the recipe creates
@@ -13,7 +13,7 @@ The input arrays work in the same way as the normal crafting recipes, check out 
 
 Adding a new shapeless recipe:
 
-     mods.extendedcrafting.TableCrafting.addShapeless(<output>, [<input>, <input>]); 
+     mods.extendedcrafting.EnderCrafting.addShapeless(<output>, [<input>, <input>]); 
 
 output = the item the recipe creates
 
@@ -22,6 +22,6 @@ input = an array of items required to make the recipe. You can have up to 81 ite
 
 Removing recipes:
 
-     mods.extendedcrafting.TableCrafting.remove(<output>);
+     mods.extendedcrafting.EnderCrafting.remove(<output>);
 
 output = the item of which you want their recipes removed
