@@ -17,7 +17,7 @@ Adding a new shapeless recipe:
 
 output = the item the recipe creates
 
-input = an array of items required to make the recipe. You can have up to 81 items
+input = an array of items required to make the recipe. You can have up to 9 items
 
 
 Removing recipes:
